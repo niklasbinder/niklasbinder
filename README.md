@@ -8,7 +8,7 @@ I use single-cell and spatial technologies to study how immune cells organize, c
 
 - **Languages:** R, Python, Unix/Linux, Git, LaTeX
 - **Libraries:** Seurat, tidyverse, scanpy, pandas, NumPy, seaborn
-- **Workflow:** R Markdown, Jupyter, Conda
+- **Workflow:** R Markdown, Jupyter, Conda, snakemake
 
 ## Data & Methods
 
